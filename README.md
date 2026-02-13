@@ -19,7 +19,7 @@ A lightweight, robust Python service to automate starting and stopping OBS strea
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/OzymandiasII/obs-scheduler.git](https://github.com/OzymandiasII/obs-scheduler.git)
+    git clone https://github.com/OzymandiasII/obs-scheduler.git
     cd obs-scheduler
     ```
 
