@@ -1,0 +1,10 @@
+.env
+
+# Python junk
+__pycache__/
+*.py[cod]
+
+.vscode/
+.venv/
+
+! .env.example

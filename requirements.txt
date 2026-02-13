@@ -1,0 +1,2 @@
+python-dotenv==1.2.1
+obsws-python==1.8.0
